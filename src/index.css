@@ -1,13 +1,27 @@
+/* podstawowe style aplikacji */
 body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  background: #f8f9fa;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.obrazek {
+  margin: 5px;
+  border-radius: 8px; /* zaokrąglone rogi */
+  max-height: 150px;
+  object-fit: cover;
+}
+
+.card-block {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  font-size: 1.8rem;
+}
+
+/* przyciski i switchy wygląd dostarczony przez Bootstrap - dodatkowe marginesy */
+.btn {
+  margin-top: 8px;
 }
